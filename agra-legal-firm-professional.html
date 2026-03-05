@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agra Legal Firm - Premier Criminal & Divorce Lawyers with 46 years of expertise. Best family law and criminal law attorneys in Agra, Mathura, Prayagraj.">
+    <meta name="keywords" content="divorce lawyer agra, criminal lawyer agra, family lawyer agra, best divorce advocate agra, 498a lawyer">
+    <meta name="author" content="Agra Legal Firm">
+    <title>Agra Legal Firm | Premier Criminal & Divorce Lawyers | 46 Years Experience</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1e3a8a;
+            --primary-dark: #0f172a;
+            --accent: #dc2626;
+            --accent-light: #fecaca;
+            --success: #16a34a;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --border: #e5e7eb;
+            --shadow: 0 10px 40px rgba(0,0,0,0.08);
+            --shadow-lg: 0 20px 60px rgba(0,0,0,0.12);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Georgia', 'Segoe UI', serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: white;
+            box-shadow: var(--shadow);
+            border-bottom: 3px solid var(--primary);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: var(--accent);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: #b91c1c;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(220, 38, 38, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .nav-container {
+                padding: 1rem;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+            padding: 5rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -5%;
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(20px); }
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            animation: slideInDown 0.8s ease;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 2rem;
+            animation: slideInUp 0.8s ease 0.2s both;
+        }
+
+        .hero-highlight {
+            background: var(--accent);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat-box {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+            text-align: center;
+            animation: slideInUp 0.8s ease 0.4s both;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--accent-light);
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.8);
+            margin-top: 0.5rem;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            margin-top: 3rem;
+            animation: slideInUp 0.8s ease 0.6s both;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            background: #b91c1c;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            padding: 1rem 2rem;
+            border: 2px solid white;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-secondary:hover {
+            background: transparent;
+            color: white;
+        }
+
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Trust Section */
+        .trust-section {
+            background: var(--bg-light);
+            padding: 3rem 2rem;
+            border-top: 3px solid var(--primary);
+        }
+
+        .trust-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .trust-item {
+            padding: 2rem;
+        }
+
+        .trust-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .trust-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .trust-item p {
+            color: var(--text-light);
+        }
+
+        .rating-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .stars {
+            color: #fbbf24;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .rating-score {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .rating-count {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Services Section */
+        .services-section {
+            padding: 5rem 2rem;
+            background: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: bold;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 2.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--accent);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+            transform-origin: left;
+        }
+
+        .service-card:hover {
+            border-color: var(--accent);
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-5px);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-list {
+            list-style: none;
+        }
+
+        .service-list li {
+            padding: 0.5rem 0;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .service-list li::before {
+            content: '✓';
+            color: var(--success);
+            font-weight: bold;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-section p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            color: rgba(255,255,255,0.95);
+        }
+
+        .highlight-box {
+            background: rgba(255,255,255,0.1);
+            border-left: 4px solid var(--accent);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .highlight-box strong {
+            color: var(--accent-light);
+        }
+
+        .achievements {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .achievement-item {
+            background: rgba(255,255,255,0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .achievement-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--accent-light);
+        }
+
+        .achievement-text {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.85);
+            margin-top: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            .achievements {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Expertise Section */
+        .expertise-section {
+            padding: 5rem 2rem;
+            background: var(--bg-light);
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .expertise-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+            box-shadow: var(--shadow);
+        }
+
+        .expertise-item h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .expertise-item p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 5rem 2rem;
+            background: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+            transition: transform 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-card a {
+            color: var(--accent-light);
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .contact-card a:hover {
+            transform: translateX(5px);
+        }
+
+        /* Call to Action Section */
+        .cta-section {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--accent) 0%, #b91c1c 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: rgba(255,255,255,0.95);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-buttons a, .cta-buttons button {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-buttons .btn-white {
+            background: white;
+            color: var(--accent);
+        }
+
+        .cta-buttons .btn-white:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .footer-section h4 {
+            color: var(--accent-light);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 2rem;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                text-align: center;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+
+        /* Accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #000;
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* Security & Trust Badge */
+        .trust-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--bg-light);
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: 1rem;
+        }
+
+        .badge-icon {
+            color: var(--success);
+        }
+
+        /* Print Styles */
+        @media print {
+            nav, .cta-section {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">⚖️ Agra Legal Firm</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="tel:+919634323234" class="cta-button">📞 Call Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="main-content">
+        <div class="hero-content">
+            <h1>Premier <span class="hero-highlight">Criminal & Divorce Lawyers</span> in Agra</h1>
+            <p class="hero-subtitle">With <strong>46 years of excellence</strong>, we protect your rights and interests in Family Law, Criminal Law, and Matrimonial Disputes</p>
+            
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <div class="stat-number">46</div>
+                    <div class="stat-label">Years of Heritage</div>
+                    <div style="font-size: 0.8rem; margin-top: 0.25rem;">Since 1977</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">4.9★</div>
+                    <div class="stat-label">Google Rating</div>
+                    <div style="font-size: 0.8rem; margin-top: 0.25rem;">103 Reviews</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Clients Served</div>
+                    <div style="font-size: 0.8rem; margin-top: 0.25rem;">Trusted Representation</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Available Service</div>
+                    <div style="font-size: 0.8rem; margin-top: 0.25rem;">Always Ready</div>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <a href="https://wa.me/919634323234" target="_blank" class="btn-primary">💬 WhatsApp Consultation</a>
+                <a href="tel:+919634323234" class="btn-secondary">📞 Call: 9634323234</a>
+            </div>
+
+            <div class="trust-badge">
+                <span class="badge-icon">✓</span>
+                <span>Verified Legal Professional | District & Session Court, Agra</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="trust-container">
+            <div class="trust-item">
+                <div class="trust-icon">⭐</div>
+                <h3>Highly Rated</h3>
+                <p>4.9 stars with 103 verified Google reviews from satisfied clients</p>
+            </div>
+            <div class="trust-item">
+                <div class="rating-box">
+                    <div class="stars">★★★★★</div>
+                    <div class="rating-score">4.9</div>
+                    <div class="rating-count">103 Google Reviews</div>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">🏛️</div>
+                <h3>Expert Representation</h3>
+                <p>In District & Session Court, Agra with extensive court experience</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive legal solutions for your specific needs</p>
+
+            <div class="services-grid">
+                <!-- Family Law -->
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Family Law</h3>
+                    <p>Expert guidance in all matrimonial and family matters with compassion and professionalism</p>
+                    <ul class="service-list">
+                        <li>Mutual Divorce</li>
+                        <li>Contested Divorce</li>
+                        <li>Alimony & Maintenance (Section 125)</li>
+                        <li>Child Custody & Guardianship</li>
+                        <li>Court Marriage Services</li>
+                        <li>Domestic Violence Cases</li>
+                    </ul>
+                </div>
+
+                <!-- Criminal Law -->
+                <div class="service-card">
+                    <div class="service-icon">⚖️</div>
+                    <h3>Criminal Law</h3>
+                    <p>Aggressive defense in criminal proceedings with proven success record</p>
+                    <ul class="service-list">
+                        <li>Bail Applications</li>
+                        <li>Criminal Trials & Appeals</li>
+                        <li>Cheating & Fraud Cases</li>
+                        <li>NDPS (Drug) Cases</li>
+                        <li>Extortion & Dacoity Defense</li>
+                        <li>Murder Cases</li>
+                    </ul>
+                </div>
+
+                <!-- Matrimonial & Specialized -->
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Specialized Services</h3>
+                    <p>Expert defense in complex and sensitive legal matters</p>
+                    <ul class="service-list">
+                        <li>498A Defense (False Accusations)</li>
+                        <li>False Rape Cases</li>
+                        <li>Money Laundering Defense</li>
+                        <li>POCSO Cases Defense</li>
+                        <li>Property & Civil Disputes</li>
+                        <li>Challan Disposal</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div>
+                    <h2>About Nishchay Sharma & Agra Legal Firm</h2>
+                    <p>Agra Legal Firm has been a pillar of legal excellence in Agra for over four decades. Founded in 1977, we have established ourselves as the most renowned and reputed legal practice specializing in Criminal Law and Family Law.</p>
+                    
+                    <p><strong>Nishchay Sharma</strong> leads a dedicated team of expert advocates committed to providing exceptional legal representation with unparalleled expertise, ethical conduct, and unwavering dedication to our clients' interests.</p>
+
+                    <div class="highlight-box">
+                        <strong>Our Heritage:</strong> Successfully representing clients in Challan Disposal, Cheating, Dacoity, Extortion, Murder, Money Laundering, NDPS, POCSO, and False Rape cases. We have gained immense experience and expertise in Bail proceedings and Criminal Trials.
+                    </div>
+
+                    <div class="achievements">
+                        <div class="achievement-item">
+                            <div class="achievement-number">46+</div>
+                            <div class="achievement-text">Years of Practice</div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-number">100+</div>
+                            <div class="achievement-text">Successful Cases</div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-number">1000+</div>
+                            <div class="achievement-text">Satisfied Clients</div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-number">4.9★</div>
+                            <div class="achievement-text">Client Rating</div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div style="background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 12px; backdrop-filter: blur(10px);">
+                        <h3 style="margin-bottom: 1.5rem; color: var(--accent-light);">Why Choose Us?</h3>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent-light); margin-bottom: 0.5rem;">✓ Expert Advocates</h4>
+                            <p>Highly experienced lawyers with deep knowledge in Criminal and Family Law</p>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent-light); margin-bottom: 0.5rem;">✓ Proven Track Record</h4>
+                            <p>Hundreds of successful cases and satisfied clients across multiple jurisdictions</p>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent-light); margin-bottom: 0.5rem;">✓ 24/7 Availability</h4>
+                            <p>Always available for emergency consultations and urgent legal matters</p>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent-light); margin-bottom: 0.5rem;">✓ Personalized Service</h4>
+                            <p>Dedicated attention to each case with customized legal strategies</p>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: var(--accent-light); margin-bottom: 0.5rem;">✓ Transparent Communication</h4>
+                            <p>Clear, honest guidance on your legal situation and expected outcomes</p>
+                        </div>
+
+                        <div>
+                            <h4 style="color: var(--accent-light); margin-bottom: 0.5rem;">✓ Multi-Jurisdiction Coverage</h4>
+                            <p>Serving Agra, Mathura, Prayagraj, and Delhi areas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise-section" id="expertise">
+        <div class="container">
+            <h2 class="section-title">Areas of Expertise</h2>
+            <p class="section-subtitle">Specialized legal services covering diverse practice areas</p>
+
+            <div class="expertise-grid">
+                <div class="expertise-item">
+                    <h4>Divorce & Separation</h4>
+                    <p>Mutual divorce, contested divorce, separation agreements with fair settlement terms</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Maintenance & Alimony</h4>
+                    <p>Section 125 CrPC maintenance, alimony calculation, modification applications</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Child Custody</h4>
+                    <p>Guardianship, custody rights, visitation arrangements protecting child's interests</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Bail & Bail Cancellation</h4>
+                    <p>Emergency bail applications, regular bail, anticipatory bail in criminal matters</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>498A Defense</h4>
+                    <p>Defense against false 498A accusations, quashing petitions, evidence handling</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>NDPS & Drug Cases</h4>
+                    <p>Defense in narcotics cases with strategic legal approach</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>False Accusations</h4>
+                    <p>Defense in false rape cases, dowry cases, extortion accusations</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Domestic Violence</h4>
+                    <p>Protection orders, restraining orders, victim representation and advocacy</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Money Laundering</h4>
+                    <p>Complex financial crime defense and PMLA Act representation</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Criminal Appeals</h4>
+                    <p>Appeals, revisions, and superior court representations</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Court Marriage</h4>
+                    <p>Special Marriage Act services, documentation, court procedures</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Civil Disputes</h4>
+                    <p>Property disputes, contract cases, inheritance matters</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">We're available 24/7 for your legal consultation</p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>Call us anytime for urgent legal consultation</p>
+                    <a href="tel:+919634323234">9634323234</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>WhatsApp</h3>
+                    <p>Quick consultation via WhatsApp messaging</p>
+                    <a href="https://wa.me/919634323234" target="_blank">Chat on WhatsApp</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>Send your case details for detailed response</p>
+                    <a href="mailto:agralegalfirm@gmail.com">agralegalfirm@gmail.com</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Office Location</h3>
+                    <p>Chamber No. 3<br>District & Session Court<br>Diwani, Agra - 282001</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">🗺️</div>
+                    <h3>Service Areas</h3>
+                    <p>Serving:<br>Agra, Mathura,<br>Prayagraj & Delhi</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">⏰</div>
+                    <h3>Hours</h3>
+                    <p>Open 24 Hours<br>Monday to Sunday<br>Emergency Available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Protect Your Rights?</h2>
+            <p>Schedule your confidential consultation with our expert legal team today</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/919634323234" target="_blank" class="btn-white">💬 WhatsApp Now</a>
+                <a href="tel:+919634323234" class="btn-white">📞 Call 9634323234</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Agra Legal Firm</h4>
+                    <p>Premier Criminal & Divorce Lawyers with 46 years of trusted legal representation in Agra.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#services">Services</a><br>
+                    <a href="#about">About Us</a><br>
+                    <a href="#expertise">Expertise</a><br>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><strong>Phone:</strong> 9634323234</p>
+                    <p><strong>Email:</strong> agralegalfirm@gmail.com</p>
+                    <p><strong>Address:</strong> Chamber No. 3, District & Session Court, Diwani, Agra</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Agra Legal Firm. All rights reserved. | Established 1977 | Nishchay Sharma, Advocate</p>
+                <p style="margin-top: 1rem; font-size: 0.85rem;">This website is for informational purposes. Consultation with a lawyer creates an attorney-client relationship.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle (if needed)
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scroll behavior for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    if (href !== '#' && document.querySelector(href)) {
+                        e.preventDefault();
+                        document.querySelector(href).scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Track CTA clicks for analytics (optional)
+            const ctaElements = document.querySelectorAll('.btn-primary, .cta-button, .contact-card a');
+            ctaElements.forEach(el => {
+                el.addEventListener('click', function() {
+                    console.log('CTA clicked:', this.textContent);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
